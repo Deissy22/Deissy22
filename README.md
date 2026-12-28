@@ -1,10 +1,10 @@
-Hi there! I'm Deissy 👋
+<h1 align="center">Hi there! I'm Deissy 👋<\h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;React+%7C+React+Native+%7C+TypeScript;Backend+%7C+Microservices+%7C+PostgreSQL;Always+building+and+learning" alt="Typing SVG" />
 </p><p align="center">
   💻 Software Developer from Colombia 🇨🇴 <br>
-  Building web and mobile applications, designing backend solutions, and exploring new technologies.
+  Building applications, designing backend solutions, and exploring new technologies.
 </p>---
 
 👩🏻‍💻 About Me
