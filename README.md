@@ -5,7 +5,9 @@
 </p><p align="center">
   💻 Software Developer from Colombia 🇨🇴 <br>
   Building applications, designing backend solutions, and exploring new technologies.
-</p>---
+</p>
+
+---
 
 👩🏻‍💻 About Me
 
