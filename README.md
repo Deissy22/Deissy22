@@ -27,14 +27,13 @@
 </p>🎨 Frontend & Mobile
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://skillicons.dev/icons?i=react,tailwind" />
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
   <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
 </p>⚙️ Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=bun,nodejs,django,postgres,mysql" />
+  <img src="https://skillicons.dev/icons?i=bun,django,postgres,mysql" />
   <img src="https://img.shields.io/badge/TypeORM-E83524?style=for-the-badge&logo=typeorm&logoColor=white" />
 </p>☁️ DevOps & Tools
 
