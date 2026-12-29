@@ -84,6 +84,20 @@ Technologies: Python · Django · PostgreSQL · JavaScript · HTML · CSS
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deissy22&theme=tokyo-night&hide_border=true"
+    width="100%"
+  />
+</p>
+  <p align="center">
+  <img
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=Deissy22&theme=tokyonight&hide_border=true"
+  />
+</p>
+
 📫 Let's Connect
 
 <p align="center">
