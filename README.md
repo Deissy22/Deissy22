@@ -69,7 +69,8 @@ Technologies: Python · Django · PostgreSQL · JavaScript · HTML · CSS
 
 <a href="https://github.com/Deissy22/Proyecto-GYM-1.2">
   <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>---
+</a>
+---
 
 🤖 Currently Exploring
 
@@ -79,13 +80,6 @@ Technologies: Python · Django · PostgreSQL · JavaScript · HTML · CSS
 - Backend development and microservices.
 
 ---
-
-📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Deissy22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deissy22&layout=compact&theme=tokyonight&hide_border=true" />
-</p>---
 
 📫 Let's Connect
 
